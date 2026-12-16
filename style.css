@@ -1,0 +1,83 @@
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+}
+
+h1 {
+  font-size: 48px;
+  color: white;
+  font-family: 'Inter', san-serif;
+  margin-bottom: 8px;
+  margin-top: 8px;
+}
+
+h2 {
+  font-size: 24px;
+  color: white;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  
+}
+
+h3 {
+  font-size: 18px;
+  color: white;
+  font-family: 'Inter', san-serif;
+}
+
+p {
+  font-family: 'Inter', san-serif;
+  color: white;
+}
+
+#header {
+  padding: 24px 24px 24px 24px;
+  background-color: #1a1a1a;
+  height: 400px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  
+}
+
+nav {
+  display: flex; 
+  gap: 16px;
+  padding: 16px;
+  background-color: #1a1a1a;
+
+  font-family: 'Inter', san-serif;
+  justify-content: flex-end;
+}
+
+nav a {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 200;
+  color: white;
+  text-decoration: none;
+}
+
+.header-left {
+  display: flex;
+  flex-direction: column;
+  align-self: flex-start;
+  justify-content: flex-start;
+  max-width: 50%;
+}
+
+.header-right {
+  max-width: 35%;
+  text-align: left;
+}
+
+.div-light {
+  background-color: #fafafa;
+  padding: 48px;
+}
+
+.div-dark {
+  background-color: #1a1a1a;
+  display: flex;
+  justify-content: flex-start;
+}
